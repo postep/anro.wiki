@@ -10,8 +10,8 @@ Plik źródłowy programu sterującego zawierający instrukcje przetwarzające w
 Na początku należy wykonać `source /opt/ros/kinetic/setup.bash`.
 Aby uruchomić środowisko należy przejśc od katalogu głównego ~/anro i uruchomic plik turtle.launch z pakietu lab1 za pomocą komendy `roslaunch lab1 turtle.launch`.
 Sterowanie przy pomocy klawiatury:
-j- skręcenie w lewo
-k- cofnięcie
-l- skręcienie w prawo
-i- do przodu
-q- zakończenie działania środowiska (po zakończeniu należy zamknąć wszystko przy pomocy CTRL+C)
+* j- skręcenie w lewo
+* k- cofnięcie
+* l- skręcienie w prawo
+* i- do przodu
+* q- zakończenie działania środowiska (po zakończeniu należy zamknąć wszystko przy pomocy CTRL+C)
