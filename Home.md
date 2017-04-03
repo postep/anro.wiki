@@ -15,3 +15,10 @@ Sterowanie przy pomocy klawiatury:
 * l- skręcienie w prawo
 * i- do przodu
 * q- zakończenie działania środowiska (po zakończeniu należy zamknąć wszystko przy pomocy CTRL+C)
+
+
+# **Struktura dzialania**
+Uruchamiany jest napisany w trakcie laboratorium program pakietu `lab1` (nazwa talker), ktory publikuje na temat `chatter`  wiadomosci typu `geometry_msgs/Twist`. Temat jest przekierowywany do tematu `turtle1/cmd_vel`. Wiadomosci odberane sa przez program pakietu `turtlesim` (nazwa sim).
+
+***
+![Struktura](https://github.com/postep/anro/blob/master/src/lab1/rosgraph.png)
