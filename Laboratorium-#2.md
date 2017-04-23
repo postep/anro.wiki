@@ -1,21 +1,21 @@
 # **Opis plików źródłowych:**
 
-###**1.  rviz.launch**
+### **1.  rviz.launch**
 Plik przechowujący istotne dane służące do poprawnego uruchomienia środowiska z robotem o sztywnych stawach.
 
-###**2.  rviz2.launch**
+### **2.  rviz2.launch**
 Plik przechowujący istotne dane służące do poprawnego uruchomienia środowiska z robotem o ruchomych stawach.
 
-###**3.  package.xml**
+### **3.  package.xml**
 Plik .xml przechowujący informacje o dopietych bibliotekach i metodach, wraz z informacjami dotyczącymi licencji i danych programu (np. wersja, twórcy).
 
-###**4.  first.urdf**
+### **4.  first.urdf**
 Plik przechowujący dane na temat modelu robota o sztywnych stawach.
 
-###**5.  dynamic.urdf**
+### **5.  dynamic.urdf**
 Plik przechowujący dane na temat modelu robota o ruchomych stawach.
 
-###**6.  urdf.rviz oraz urdf.vcg**
+### **6.  urdf.rviz oraz urdf.vcg**
 Plik przechowujący konfigurację rviz.
 
 # **Instrukcja**
