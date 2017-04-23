@@ -21,5 +21,6 @@ Plik przechowujący konfigurację rviz.
 # **Instrukcja**
 Na początku należy wykonać source /opt/ros/kinetic/setup.bash. Aby uruchomić środowisko należy przejśc od katalogu głównego ~/anro i uruchomić wybrany z modeli statyczny bądź dynamiczny jedną z poniższych komend:
 
-** * `roslaunch lab2 rviz.launch`** - model statyczny
-** * `roslaunch lab2 rviz2.launch`** - model dynamiczny
+* **`roslaunch lab2 rviz.launch`** - model statyczny
+
+* **`roslaunch lab2 rviz2.launch`** - model dynamiczny
