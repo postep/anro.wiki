@@ -24,3 +24,6 @@ Na początku należy wykonać source /opt/ros/kinetic/setup.bash. Aby uruchomić
 * **`roslaunch lab2 rviz.launch`** - model statyczny
 
 * **`roslaunch lab2 rviz2.launch`** - model dynamiczny
+
+## Graf pokazujący współpracę joint_state_publisher ##
+![](https://github.com/postep/anro/blob/master/src/lab2/graphs/rviz2.png)
