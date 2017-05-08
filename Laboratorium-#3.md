@@ -18,4 +18,4 @@ Na początku należy wykonać source `opt/ros/kinetic/setup.bash`. Aby uruchomi�
 * **`roslaunch lab3 rviz2.launch`** - model podstawowy, wraz z pozycjami NONKDL i KDL
 
 ## Graf pokazujący współpracę `joint_state_publisher` z `robot_state_publisher`, `NONKDL_DKIN` oraz `KDL_DKIN` ##
-![](https://github.com/postep/anro/blob/master/src/lab3/graphs/???)
+![](https://github.com/postep/anro/blob/master/src/lab3/graphs/rviz3.png)
